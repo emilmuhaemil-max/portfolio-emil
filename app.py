@@ -80,7 +80,7 @@ with col_info:
     with col_contact2:
         st.markdown("✉️ **Email:** [emil.muhaemil@gmail.com](mailto:emil.muhaemil@gmail.com)")
     with col_contact3:
-        st.markdown("🔗 **LinkedIn:** [Profil LinkedIn](https://linkedin.com/in/emil-muhaemil)")
+        st.markdown("🔗 **LinkedIn:** [Profil LinkedIn](https://www.linkedin.com/in/emil-muhaemil-548b5892/)")
 
 st.divider()
 
