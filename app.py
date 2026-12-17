@@ -65,11 +65,11 @@ with col_foto:
 
 with col_info:
     st.markdown('<div class="main-title">EMIL MUHAEMIL, SE, M.Ak, CRMP </div>', unsafe_allow_html=True)
-    st.markdown('<div class="sub-title">Internal Audit Manager | Risk & Anti-Fraud Specialist | Data Analytics (Python)</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sub-title">Internal Audit | Risk & Anti-Fraud | Compliance  | Data Analytics (Python)</div>', unsafe_allow_html=True)
     
     st.write("""
-    Internal Audit Manager dan Spesialis Manajemen Risiko dengan 15+ tahun pengalaman di sektor jasa keuangan 
-    (multifinance, pergadaian), properti/BUMD, dan energi. Berpengalaman memimpin Risk-Based Internal Audit, 
+    Praktisi Internal Audit dan Manajemen Risiko dengan 15+ tahun pengalaman di sektor jasa keuangan 
+    (multifinance, pergadaian), properti/BUMD, dan energi. Berpengalaman dalam Risk-Based Internal Audit, 
     investigasi fraud forensik, evaluasi pengendalian internal, dan kepatuhan regulasi (OJK, BI, PPATK). 
     Mahir memanfaatkan Python untuk audit automation, continuous monitoring, dan deteksi anomali transaksi.
     """)
@@ -99,16 +99,16 @@ with tab_exp:
     with st.expander("**PT Maju Aman Sejahtera (Gadai Mas – Serba Mulia Group)** | Des 2023 – Sekarang", expanded=True):
         st.caption("Internal Audit - Quality Assurance Head (Sec.Head) | Jakarta")
         st.markdown("""
+        * Merumuskan Audit Plan, mengelola fungsi Audit Internal (Kantor Pusat & Area)
         * Mengawasi jaminan kualitas audit internal pada jaringan **250+ Kantor Cabang Pembantu (KCP)** secara nasional[cite: 5, 6].
-        * Mengembangkan skrip otomasi data dengan **Python** untuk *continuous monitoring* dan deteksi anomali transaksi berisiko fraud[cite: 5, 6].
-        * Mengevaluasi sistem kontrol internal dan memperbarui SOP operasional guna memperkuat mitigasi risiko cabang[cite: 5, 6].
+        * Mengembangkan skrip otomasi data dengan **Python** untuk *continuous monitoring* dan deteksi anomali transaksi berisiko / fraud[cite: 5, 6].
         """)
 
     with st.expander("**PT Pulomas Jaya (Jakarta Propertindo / JAKPRO Group)** | Mar 2022 – Sep 2023"):
         st.caption("Internal Audit Manager / Assistant Vice President (AVP) | Jakarta")
         st.markdown("""
-        * Memimpin fungsi audit internal korporasi sektor properti dan pengelolaan aset daerah sesuai standar tata kelola BUMD[cite: 5, 6].
-        * Menyusun dan mengeksekusi **Program Kerja Audit Tahunan (PKAT)** berbasis risiko serta melapor ke Komite Audit dan Direksi[cite: 5, 6].
+        * Memimpin fungsi audit internal korporasi sektor properti dan pengelolaan aset  sesuai standar tata kelola BUMD[cite: 5, 6].
+        * Menyusun dan mengeksekusi **Program Kerja Audit Tahunan (PKAT)** berbasis risiko serta membut pelaporan ke pihak terkait[cite: 5, 6].
         * Mengetatkan pengawasan pengendalian internal pada proses pengadaan barang/jasa (*procurement*) dan manajemen proyek[cite: 5, 6].
         """)
 
@@ -190,6 +190,7 @@ with tab_cert:
     with col_c1:
         st.markdown("#### 📜 Sertifikasi & Pelatihan")
         st.markdown("""
+        * **CRMP** – Certified Risk Management Professional *(BNSP, 2026)*[cite: 5, 6]
         * **CIAPS** – Certified Internal Audit Professional Specialist *(Revolution Mind Indonesia, 2025)*[cite: 5, 6]
         * **CIA Review** – Certified Internal Auditor *(PPA Universitas Indonesia, 2022–2023)*[cite: 5, 6]
         * **Anti-Fraud Awareness Certification** *(LPPI & APPI, 2019)*[cite: 5, 6]
@@ -202,7 +203,7 @@ with tab_cert:
         st.markdown("#### 🏛️ Asosiasi Profesi")
         st.markdown("""
         * **Institute of Internal Auditors (IIA) Indonesia**  
-          *Anggota Aktif (Member ID: 3132267)* &bull; 2021 – Sekarang[cite: 5, 6]
+          *Anggota (Member ID: 3132267)* &bull; 2021 – Sekarang[cite: 5, 6]
         """)
 
 # --- FOOTER ---
