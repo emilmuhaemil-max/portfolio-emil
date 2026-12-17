@@ -97,7 +97,7 @@ with tab_exp:
     st.subheader("Riwayat Profesional")
     
     with st.expander("**PT Maju Aman Sejahtera (Gadai Mas – Serba Mulia Group)** | Des 2023 – Sekarang", expanded=True):
-        st.caption("Internal Audit - Quality Assurance Officer (Supervisor) | Jakarta")
+        st.caption("Internal Audit - Quality Assurance Head (Sec.Head) | Jakarta")
         st.markdown("""
         * Mengawasi jaminan kualitas audit internal pada jaringan **250+ Kantor Cabang Pembantu (KCP)** secara nasional[cite: 5, 6].
         * Mengembangkan skrip otomasi data dengan **Python** untuk *continuous monitoring* dan deteksi anomali transaksi berisiko fraud[cite: 5, 6].
