@@ -4,7 +4,7 @@ import base64
 
 # Konfigurasi Halaman
 st.set_page_config(
-    page_title="Emil Muhaemil, SE, M.Ak | Executive Profile",
+    page_title="Emil Muhaemil, SE, M.Ak, CRMP | Executive Profile",
     page_icon="💼",
     layout="wide"
 )
@@ -64,7 +64,7 @@ with col_foto:
     render_profile_picture()
 
 with col_info:
-    st.markdown('<div class="main-title">EMIL MUHAEMIL, SE, M.Ak</div>', unsafe_allow_html=True)
+    st.markdown('<div class="main-title">EMIL MUHAEMIL, SE, M.Ak, CRMP </div>', unsafe_allow_html=True)
     st.markdown('<div class="sub-title">Internal Audit Manager | Risk & Anti-Fraud Specialist | Data Analytics (Python)</div>', unsafe_allow_html=True)
     
     st.write("""
